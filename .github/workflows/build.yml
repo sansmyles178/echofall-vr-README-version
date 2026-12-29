@@ -10,7 +10,7 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - name: Unpack project
-        run: unzip -o echofall_lobby_test.zip -d game
+       run: unzip -o 'echofall*.zip' -d game
       - name: Get Godot, templates and Meta plugin
         run: |
           wget -q $G/Godot_v4.8-stable_linux.x86_64.zip $G/Godot_v4.8-stable_export_templates.tpz
